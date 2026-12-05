@@ -1,4 +1,4 @@
-#Y2H
+## Y2H
 Cybersecurity learner from Morocco, with a hands-on approach to learning. I focus on **penetration testing**, and I learn best by building, breaking, and documenting things myself.
 
 ---
@@ -23,16 +23,9 @@ I started in programming and Linux before moving into security. I'm self-taught,
 |---|---|
 | Programming | Python, C, C++ |
 | Operating Systems | Linux (Arch), Windows |
-| Networking | TCP/IP fundamentals, studying CCNA |
+| Networking | CCNA|
 | Recon & Enumeration | Nmap, Gobuster |
 | Exploitation | Metasploit, practice on Metasploitable 2 |
-
----
-
-## Practice & Labs
-
-- TryHackMe: Jr Penetration Tester path, plus rooms such as *Mr Robot* and *RootMe*
-- Metasploitable 2 as a local practice target
 
 ---
 
