@@ -24,9 +24,6 @@ I started in programming and Linux before moving into security. I'm self-taught,
 | Programming | Python, C, C++ |
 | Operating Systems | Linux (Arch), Windows |
 | Networking | CCNA|
-| Recon & Enumeration | Nmap, Gobuster |
-| Exploitation | Metasploit, practice on Metasploitable 2 |
-
 ---
 
 ## Projects
