@@ -1,42 +1,43 @@
-## Y2H
-Cybersecurity learner from Morocco, with a hands-on approach to learning. I focus on **penetration testing**, and I learn best by building, breaking, and documenting things myself.
+# Y2H 👻
+
+**I break things in labs so I learn how to defend them.**
+
+Self-taught, based in Morocco. I started with C++ and Linux, then fell into security and never left.
 
 ---
 
-## About Me
+### 🔎 Right now
 
-I started in programming and Linux before moving into security. I'm self-taught, I prefer practical labs over theory, and I'm working on documenting what I learn through writeups. I'm also improving my technical English as part of this journey.
+- Climbing the **Jr Penetration Tester** path on TryHackMe
+- Studying for **eJPT**, with **OSCP** as the long-term target
+- Going through CCNA so I actually understand the traffic I'm attacking
+- Learning to write proper writeups (the part I'm worst at, so I'm practicing it in public)
 
----
+### 🧰 Toolbox
 
-## What I'm Working On
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
-- **Penetration testing:** following the *Jr Penetration Tester* path on TryHackMe and practicing on CTF rooms and local labs.
-- **Certification:** preparing for **eJPT** (INE).
-- **Fundamentals:** CCNA networking and Linux administration.
+Daily driver: Arch Linux. Go-to tools: Nmap, Gobuster, Metasploit.
 
----
+### 🏆 Proof of work
 
-## Skills
+- TryHackMe: [Y2H](https://tryhackme.com/p/Y2H) (add your rank here)
+- Rooms solved: Mr Robot, RootMe, and more
+- Lab at home: Metasploitable 2
+- Built a few C++ projects, including a calculator
 
-| Area | Details |
-|---|---|
-| Programming | Python, C, C++ |
-| Operating Systems | Linux (Arch), Windows |
-| Networking | CCNA|
----
+### 📓 Writeups
 
-## Projects
+Coming soon. The first one is the hardest, so I'm starting small.
 
-- Several C++ projects, including a calculator application
-- CTF writeups (coming soon in this profile)
+### 🌍 Side quest
 
----
-
-## Goals
-
-1. Pass **eJPT & OSCP**  and build a solid pentesting methodology.
-2. Publish clear, well-structured writeups for every lab I complete.
-3. Reach a professional level of technical English.
+Leveling up my English, because every good writeup and every good tool seems to be written in it.
 
 ---
+
+*If you're also learning, feel free to say hi.*
