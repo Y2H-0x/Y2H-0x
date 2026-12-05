@@ -21,11 +21,13 @@ Self-taught, based in Morocco. I started with C++ and Linux, then fell into secu
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
-Daily driver: Arch Linux. Go-to tools: Nmap, Gobuster, Metasploit.
+Daily driver: Arch Linux. Go-to tools: Nmap, Gobuster, Metasploit and more.
 
 ### 🏆 Proof of work
 
-- TryHackMe: [Y2H](https://tryhackme.com/p/Y2H) (add your rank here)
+- TryHackMe: [Y2H](https://tryhackme.com/p/Y2H), Level 6 **[VOYAGER]**, Top 20%
+- Ranked #3,636 in Morocco (all time)
+- 21 rooms completed, 5 badges earned
 - Rooms solved: Mr Robot, RootMe, and more
 - Lab at home: Metasploitable 2
 - Built a few C++ projects, including a calculator
