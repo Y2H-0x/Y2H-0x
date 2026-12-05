@@ -30,15 +30,11 @@ Daily driver: Arch Linux. Go-to tools: Nmap, Gobuster, Metasploit and more.
 - 21 rooms completed, 5 badges earned
 - Rooms solved: Mr Robot, RootMe, and more
 - Lab at home: Metasploitable 2
-- Built a few C++ projects, including a calculator
+- Built a few C++ projects.
 
 ### 📓 Writeups
 
 Coming soon. The first one is the hardest, so I'm starting small.
-
-### 🌍 Side quest
-
-Leveling up my English, because every good writeup and every good tool seems to be written in it.
 
 ---
 
