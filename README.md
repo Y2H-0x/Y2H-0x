@@ -35,7 +35,7 @@ I started in programming and Linux before moving into security. I'm self-taught,
 
 ## Goals
 
-1. Pass **eJPT** and build a solid pentesting methodology.
+1. Pass **eJPT & OSCP**  and build a solid pentesting methodology.
 2. Publish clear, well-structured writeups for every lab I complete.
 3. Reach a professional level of technical English.
 
